@@ -38,7 +38,25 @@ const lines = [
   "就像這一片屬於妳的夜空",
   "妳只要抬頭看看 就會發現我一直都在",
   "若是剛好有一顆流星劃破夜空",
-  "那就容許我 先替我們許下一個願望吧"
+  "那就容許我 先替我們許下一個願望吧",
+  "但如果妳現在想先停一下",
+  "那也沒關係",
+  "我不希望這份喜歡變成妳的壓力",
+  "我也不會把等待說得像一種委屈",
+  "妳不用急著替我想太多",
+  "更不用急著怕我失望",
+  "因為我喜歡妳這件事",
+  "我本來就不是為了換一個立刻的結果",
+  "妳想慢一點 我就陪妳",
+  "妳想先把自己的心照顧好",
+  "我就先把想說的話輕輕放著",
+  "只是安安靜靜地把位置留給妳",
+  "如果有一天妳願意回頭看看",
+  "我希望妳看到的",
+  "不是壓力 不是虧欠",
+  "而是一個跟原本的我",
+  "還在原地好好喜歡妳",
+  "直到妳真的準備好了為止"
 ];
 
 let lineIndex = 0;
@@ -202,7 +220,7 @@ function showNextLine() {
       { opacity: 0, transform: "translateX(-50%) translateY(-8px)", filter: "blur(8px)" }
     ],
     {
-      duration: 5800,
+      duration: 7200,
       easing: "ease-out",
       fill: "forwards"
     }
@@ -212,7 +230,7 @@ function showNextLine() {
 function startWhisperLoop() {
   showNextLine();
   clearInterval(whisperTimer);
-  whisperTimer = setInterval(showNextLine, 5800);
+  whisperTimer = setInterval(showNextLine, 7200);
 }
 
 async function startExperience() {
