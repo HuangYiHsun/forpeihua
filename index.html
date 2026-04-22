@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>for u</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="scene">
+      <canvas id="stars"></canvas>
+      <canvas id="meteors"></canvas>
+
+      <div class="moon" aria-hidden="true"></div>
+      <div class="sky-glow" aria-hidden="true"></div>
+
+      <div class="foreground" aria-hidden="true">
+        <div class="hill hill-back"></div>
+        <div class="hill hill-front"></div>
+
+        <div class="couple">
+          <div class="figure left">
+            <span class="head"></span>
+            <span class="body"></span>
+          </div>
+
+          <div class="figure right">
+            <span class="head"></span>
+            <span class="body"></span>
+          </div>
+        </div>
+      </div>
+
+      <div id="whisper" class="whisper" aria-live="polite"></div>
+
+      <button id="audioHint" class="audio-hint" type="button">
+        tap anywhere to start
+      </button>
+
+      <audio id="bgm" src="bgm.mp3" loop preload="auto"></audio>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
